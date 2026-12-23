@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Сообщить об ошибке в SIPOUT Calls
+    url: https://calls.sipout.ai/#bug-bounty
+    about: Отправьте описание и файлы через закрытую форму. Не публикуйте детали уязвимости здесь.
